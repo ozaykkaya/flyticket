@@ -1,0 +1,569 @@
+[
+  {
+    "city_id": "01",
+    "city_name": "Adana",
+    "_id": "mp2xd6sybzicb1q1",
+    "createdAt": "2026-05-12T17:49:03.538Z",
+    "updatedAt": "2026-05-12T17:49:03.539Z"
+  },
+  {
+    "city_id": "02",
+    "city_name": "Adıyaman",
+    "_id": "mp2xd6t0olah01vg",
+    "createdAt": "2026-05-12T17:49:03.540Z",
+    "updatedAt": "2026-05-12T17:49:03.540Z"
+  },
+  {
+    "city_id": "03",
+    "city_name": "Afyonkarahisar",
+    "_id": "mp2xd6t1ykaufw9d",
+    "createdAt": "2026-05-12T17:49:03.541Z",
+    "updatedAt": "2026-05-12T17:49:03.541Z"
+  },
+  {
+    "city_id": "04",
+    "city_name": "Ağrı",
+    "_id": "mp2xd6t1sesgcs9f",
+    "createdAt": "2026-05-12T17:49:03.541Z",
+    "updatedAt": "2026-05-12T17:49:03.541Z"
+  },
+  {
+    "city_id": "05",
+    "city_name": "Amasya",
+    "_id": "mp2xd6t2gvc5thvy",
+    "createdAt": "2026-05-12T17:49:03.542Z",
+    "updatedAt": "2026-05-12T17:49:03.542Z"
+  },
+  {
+    "city_id": "06",
+    "city_name": "Ankara",
+    "_id": "mp2xd6t22trk33s5",
+    "createdAt": "2026-05-12T17:49:03.542Z",
+    "updatedAt": "2026-05-12T17:49:03.542Z"
+  },
+  {
+    "city_id": "07",
+    "city_name": "Antalya",
+    "_id": "mp2xd6t3cxe7bo4r",
+    "createdAt": "2026-05-12T17:49:03.543Z",
+    "updatedAt": "2026-05-12T17:49:03.543Z"
+  },
+  {
+    "city_id": "08",
+    "city_name": "Artvin",
+    "_id": "mp2xd6t3jm3xoyxh",
+    "createdAt": "2026-05-12T17:49:03.543Z",
+    "updatedAt": "2026-05-12T17:49:03.543Z"
+  },
+  {
+    "city_id": "09",
+    "city_name": "Aydın",
+    "_id": "mp2xd6t4usebzgr7",
+    "createdAt": "2026-05-12T17:49:03.544Z",
+    "updatedAt": "2026-05-12T17:49:03.544Z"
+  },
+  {
+    "city_id": "10",
+    "city_name": "Balıkesir",
+    "_id": "mp2xd6t4qd190ixe",
+    "createdAt": "2026-05-12T17:49:03.544Z",
+    "updatedAt": "2026-05-12T17:49:03.544Z"
+  },
+  {
+    "city_id": "11",
+    "city_name": "Bilecik",
+    "_id": "mp2xd6t5yjof8hmv",
+    "createdAt": "2026-05-12T17:49:03.545Z",
+    "updatedAt": "2026-05-12T17:49:03.545Z"
+  },
+  {
+    "city_id": "12",
+    "city_name": "Bingöl",
+    "_id": "mp2xd6t6a3ia5n87",
+    "createdAt": "2026-05-12T17:49:03.546Z",
+    "updatedAt": "2026-05-12T17:49:03.546Z"
+  },
+  {
+    "city_id": "13",
+    "city_name": "Bitlis",
+    "_id": "mp2xd6t65vsuimvd",
+    "createdAt": "2026-05-12T17:49:03.546Z",
+    "updatedAt": "2026-05-12T17:49:03.546Z"
+  },
+  {
+    "city_id": "14",
+    "city_name": "Bolu",
+    "_id": "mp2xd6t7z04walq5",
+    "createdAt": "2026-05-12T17:49:03.547Z",
+    "updatedAt": "2026-05-12T17:49:03.547Z"
+  },
+  {
+    "city_id": "15",
+    "city_name": "Burdur",
+    "_id": "mp2xd6t88fst243x",
+    "createdAt": "2026-05-12T17:49:03.548Z",
+    "updatedAt": "2026-05-12T17:49:03.548Z"
+  },
+  {
+    "city_id": "16",
+    "city_name": "Bursa",
+    "_id": "mp2xd6t8p7p03gu2",
+    "createdAt": "2026-05-12T17:49:03.548Z",
+    "updatedAt": "2026-05-12T17:49:03.548Z"
+  },
+  {
+    "city_id": "17",
+    "city_name": "Çanakkale",
+    "_id": "mp2xd6t9sp9u0mg6",
+    "createdAt": "2026-05-12T17:49:03.549Z",
+    "updatedAt": "2026-05-12T17:49:03.549Z"
+  },
+  {
+    "city_id": "18",
+    "city_name": "Çankırı",
+    "_id": "mp2xd6t9uj7co1tb",
+    "createdAt": "2026-05-12T17:49:03.549Z",
+    "updatedAt": "2026-05-12T17:49:03.549Z"
+  },
+  {
+    "city_id": "19",
+    "city_name": "Çorum",
+    "_id": "mp2xd6t9y3suw60l",
+    "createdAt": "2026-05-12T17:49:03.549Z",
+    "updatedAt": "2026-05-12T17:49:03.549Z"
+  },
+  {
+    "city_id": "20",
+    "city_name": "Denizli",
+    "_id": "mp2xd6tam6josu25",
+    "createdAt": "2026-05-12T17:49:03.550Z",
+    "updatedAt": "2026-05-12T17:49:03.550Z"
+  },
+  {
+    "city_id": "21",
+    "city_name": "Diyarbakır",
+    "_id": "mp2xd6tazo59zkin",
+    "createdAt": "2026-05-12T17:49:03.550Z",
+    "updatedAt": "2026-05-12T17:49:03.550Z"
+  },
+  {
+    "city_id": "22",
+    "city_name": "Edirne",
+    "_id": "mp2xd6tbcrvd93r8",
+    "createdAt": "2026-05-12T17:49:03.551Z",
+    "updatedAt": "2026-05-12T17:49:03.551Z"
+  },
+  {
+    "city_id": "23",
+    "city_name": "Elazığ",
+    "_id": "mp2xd6tc9k83qpt2",
+    "createdAt": "2026-05-12T17:49:03.552Z",
+    "updatedAt": "2026-05-12T17:49:03.552Z"
+  },
+  {
+    "city_id": "24",
+    "city_name": "Erzincan",
+    "_id": "mp2xd6tdsi6wdmx1",
+    "createdAt": "2026-05-12T17:49:03.553Z",
+    "updatedAt": "2026-05-12T17:49:03.553Z"
+  },
+  {
+    "city_id": "25",
+    "city_name": "Erzurum",
+    "_id": "mp2xd6temlw9xewj",
+    "createdAt": "2026-05-12T17:49:03.554Z",
+    "updatedAt": "2026-05-12T17:49:03.554Z"
+  },
+  {
+    "city_id": "26",
+    "city_name": "Eskişehir",
+    "_id": "mp2xd6te77jj1t6z",
+    "createdAt": "2026-05-12T17:49:03.554Z",
+    "updatedAt": "2026-05-12T17:49:03.554Z"
+  },
+  {
+    "city_id": "27",
+    "city_name": "Gaziantep",
+    "_id": "mp2xd6tflhhv1t02",
+    "createdAt": "2026-05-12T17:49:03.555Z",
+    "updatedAt": "2026-05-12T17:49:03.555Z"
+  },
+  {
+    "city_id": "28",
+    "city_name": "Giresun",
+    "_id": "mp2xd6tfakrtynbp",
+    "createdAt": "2026-05-12T17:49:03.555Z",
+    "updatedAt": "2026-05-12T17:49:03.555Z"
+  },
+  {
+    "city_id": "29",
+    "city_name": "Gümüşhane",
+    "_id": "mp2xd6tg4ni2mref",
+    "createdAt": "2026-05-12T17:49:03.556Z",
+    "updatedAt": "2026-05-12T17:49:03.556Z"
+  },
+  {
+    "city_id": "30",
+    "city_name": "Hakkari",
+    "_id": "mp2xd6thc0w2f29y",
+    "createdAt": "2026-05-12T17:49:03.557Z",
+    "updatedAt": "2026-05-12T17:49:03.557Z"
+  },
+  {
+    "city_id": "31",
+    "city_name": "Hatay",
+    "_id": "mp2xd6thehuo7ym8",
+    "createdAt": "2026-05-12T17:49:03.557Z",
+    "updatedAt": "2026-05-12T17:49:03.557Z"
+  },
+  {
+    "city_id": "32",
+    "city_name": "Isparta",
+    "_id": "mp2xd6tiv76szfl5",
+    "createdAt": "2026-05-12T17:49:03.558Z",
+    "updatedAt": "2026-05-12T17:49:03.558Z"
+  },
+  {
+    "city_id": "33",
+    "city_name": "Mersin",
+    "_id": "mp2xd6tjsk3b2vr2",
+    "createdAt": "2026-05-12T17:49:03.559Z",
+    "updatedAt": "2026-05-12T17:49:03.559Z"
+  },
+  {
+    "city_id": "34",
+    "city_name": "İstanbul",
+    "_id": "mp2xd6tj6ge7cdrm",
+    "createdAt": "2026-05-12T17:49:03.559Z",
+    "updatedAt": "2026-05-12T17:49:03.559Z"
+  },
+  {
+    "city_id": "35",
+    "city_name": "İzmir",
+    "_id": "mp2xd6tkkd59ybo4",
+    "createdAt": "2026-05-12T17:49:03.560Z",
+    "updatedAt": "2026-05-12T17:49:03.560Z"
+  },
+  {
+    "city_id": "36",
+    "city_name": "Kars",
+    "_id": "mp2xd6tlf4g5lqrt",
+    "createdAt": "2026-05-12T17:49:03.561Z",
+    "updatedAt": "2026-05-12T17:49:03.561Z"
+  },
+  {
+    "city_id": "37",
+    "city_name": "Kastamonu",
+    "_id": "mp2xd6tl13eolmsu",
+    "createdAt": "2026-05-12T17:49:03.561Z",
+    "updatedAt": "2026-05-12T17:49:03.561Z"
+  },
+  {
+    "city_id": "38",
+    "city_name": "Kayseri",
+    "_id": "mp2xd6tmsicvzjb4",
+    "createdAt": "2026-05-12T17:49:03.562Z",
+    "updatedAt": "2026-05-12T17:49:03.562Z"
+  },
+  {
+    "city_id": "39",
+    "city_name": "Kırklareli",
+    "_id": "mp2xd6tn2v01xh40",
+    "createdAt": "2026-05-12T17:49:03.563Z",
+    "updatedAt": "2026-05-12T17:49:03.563Z"
+  },
+  {
+    "city_id": "40",
+    "city_name": "Kırşehir",
+    "_id": "mp2xd6tnb7rmif2e",
+    "createdAt": "2026-05-12T17:49:03.563Z",
+    "updatedAt": "2026-05-12T17:49:03.563Z"
+  },
+  {
+    "city_id": "41",
+    "city_name": "Kocaeli",
+    "_id": "mp2xd6to6xr6k2io",
+    "createdAt": "2026-05-12T17:49:03.564Z",
+    "updatedAt": "2026-05-12T17:49:03.564Z"
+  },
+  {
+    "city_id": "42",
+    "city_name": "Konya",
+    "_id": "mp2xd6tow13x96kb",
+    "createdAt": "2026-05-12T17:49:03.564Z",
+    "updatedAt": "2026-05-12T17:49:03.564Z"
+  },
+  {
+    "city_id": "43",
+    "city_name": "Kütahya",
+    "_id": "mp2xd6tpimi7kcmj",
+    "createdAt": "2026-05-12T17:49:03.565Z",
+    "updatedAt": "2026-05-12T17:49:03.565Z"
+  },
+  {
+    "city_id": "44",
+    "city_name": "Malatya",
+    "_id": "mp2xd6tq6jwhvs55",
+    "createdAt": "2026-05-12T17:49:03.566Z",
+    "updatedAt": "2026-05-12T17:49:03.566Z"
+  },
+  {
+    "city_id": "45",
+    "city_name": "Manisa",
+    "_id": "mp2xd6tryujt31fy",
+    "createdAt": "2026-05-12T17:49:03.567Z",
+    "updatedAt": "2026-05-12T17:49:03.567Z"
+  },
+  {
+    "city_id": "46",
+    "city_name": "Kahramanmaraş",
+    "_id": "mp2xd6trcvzbill3",
+    "createdAt": "2026-05-12T17:49:03.567Z",
+    "updatedAt": "2026-05-12T17:49:03.567Z"
+  },
+  {
+    "city_id": "47",
+    "city_name": "Mardin",
+    "_id": "mp2xd6ts5q2ab98r",
+    "createdAt": "2026-05-12T17:49:03.568Z",
+    "updatedAt": "2026-05-12T17:49:03.568Z"
+  },
+  {
+    "city_id": "48",
+    "city_name": "Muğla",
+    "_id": "mp2xd6tsygt084hn",
+    "createdAt": "2026-05-12T17:49:03.568Z",
+    "updatedAt": "2026-05-12T17:49:03.568Z"
+  },
+  {
+    "city_id": "49",
+    "city_name": "Muş",
+    "_id": "mp2xd6ttedspmjjr",
+    "createdAt": "2026-05-12T17:49:03.569Z",
+    "updatedAt": "2026-05-12T17:49:03.569Z"
+  },
+  {
+    "city_id": "50",
+    "city_name": "Nevşehir",
+    "_id": "mp2xd6ttovud3vjk",
+    "createdAt": "2026-05-12T17:49:03.569Z",
+    "updatedAt": "2026-05-12T17:49:03.569Z"
+  },
+  {
+    "city_id": "51",
+    "city_name": "Niğde",
+    "_id": "mp2xd6tulh8gbj2j",
+    "createdAt": "2026-05-12T17:49:03.570Z",
+    "updatedAt": "2026-05-12T17:49:03.570Z"
+  },
+  {
+    "city_id": "52",
+    "city_name": "Ordu",
+    "_id": "mp2xd6tv1g1f3dz0",
+    "createdAt": "2026-05-12T17:49:03.571Z",
+    "updatedAt": "2026-05-12T17:49:03.571Z"
+  },
+  {
+    "city_id": "53",
+    "city_name": "Rize",
+    "_id": "mp2xd6tvw2hg1ag1",
+    "createdAt": "2026-05-12T17:49:03.571Z",
+    "updatedAt": "2026-05-12T17:49:03.571Z"
+  },
+  {
+    "city_id": "54",
+    "city_name": "Sakarya",
+    "_id": "mp2xd6twsw182owh",
+    "createdAt": "2026-05-12T17:49:03.572Z",
+    "updatedAt": "2026-05-12T17:49:03.572Z"
+  },
+  {
+    "city_id": "55",
+    "city_name": "Samsun",
+    "_id": "mp2xd6txn1n1m7et",
+    "createdAt": "2026-05-12T17:49:03.573Z",
+    "updatedAt": "2026-05-12T17:49:03.573Z"
+  },
+  {
+    "city_id": "56",
+    "city_name": "Siirt",
+    "_id": "mp2xd6txw2zgs6qx",
+    "createdAt": "2026-05-12T17:49:03.573Z",
+    "updatedAt": "2026-05-12T17:49:03.573Z"
+  },
+  {
+    "city_id": "57",
+    "city_name": "Sinop",
+    "_id": "mp2xd6ty3iakhbrg",
+    "createdAt": "2026-05-12T17:49:03.574Z",
+    "updatedAt": "2026-05-12T17:49:03.574Z"
+  },
+  {
+    "city_id": "58",
+    "city_name": "Sivas",
+    "_id": "mp2xd6tzi7wpnp4p",
+    "createdAt": "2026-05-12T17:49:03.575Z",
+    "updatedAt": "2026-05-12T17:49:03.575Z"
+  },
+  {
+    "city_id": "59",
+    "city_name": "Tekirdağ",
+    "_id": "mp2xd6tzd1vo6vlh",
+    "createdAt": "2026-05-12T17:49:03.575Z",
+    "updatedAt": "2026-05-12T17:49:03.575Z"
+  },
+  {
+    "city_id": "60",
+    "city_name": "Tokat",
+    "_id": "mp2xd6tzh26yb7zm",
+    "createdAt": "2026-05-12T17:49:03.575Z",
+    "updatedAt": "2026-05-12T17:49:03.575Z"
+  },
+  {
+    "city_id": "61",
+    "city_name": "Trabzon",
+    "_id": "mp2xd6u04bc43tdx",
+    "createdAt": "2026-05-12T17:49:03.576Z",
+    "updatedAt": "2026-05-12T17:49:03.576Z"
+  },
+  {
+    "city_id": "62",
+    "city_name": "Tunceli",
+    "_id": "mp2xd6u18v9c51ds",
+    "createdAt": "2026-05-12T17:49:03.577Z",
+    "updatedAt": "2026-05-12T17:49:03.577Z"
+  },
+  {
+    "city_id": "63",
+    "city_name": "Şanlıurfa",
+    "_id": "mp2xd6u1p3idsw7c",
+    "createdAt": "2026-05-12T17:49:03.577Z",
+    "updatedAt": "2026-05-12T17:49:03.577Z"
+  },
+  {
+    "city_id": "64",
+    "city_name": "Uşak",
+    "_id": "mp2xd6u2a6nfapr2",
+    "createdAt": "2026-05-12T17:49:03.578Z",
+    "updatedAt": "2026-05-12T17:49:03.578Z"
+  },
+  {
+    "city_id": "65",
+    "city_name": "Van",
+    "_id": "mp2xd6u297ldspgq",
+    "createdAt": "2026-05-12T17:49:03.578Z",
+    "updatedAt": "2026-05-12T17:49:03.578Z"
+  },
+  {
+    "city_id": "66",
+    "city_name": "Yozgat",
+    "_id": "mp2xd6u3ut1tmqqh",
+    "createdAt": "2026-05-12T17:49:03.579Z",
+    "updatedAt": "2026-05-12T17:49:03.579Z"
+  },
+  {
+    "city_id": "67",
+    "city_name": "Zonguldak",
+    "_id": "mp2xd6u3kfa06oq3",
+    "createdAt": "2026-05-12T17:49:03.579Z",
+    "updatedAt": "2026-05-12T17:49:03.579Z"
+  },
+  {
+    "city_id": "68",
+    "city_name": "Aksaray",
+    "_id": "mp2xd6u4g93ribqh",
+    "createdAt": "2026-05-12T17:49:03.580Z",
+    "updatedAt": "2026-05-12T17:49:03.580Z"
+  },
+  {
+    "city_id": "69",
+    "city_name": "Bayburt",
+    "_id": "mp2xd6u5r80qr1z3",
+    "createdAt": "2026-05-12T17:49:03.581Z",
+    "updatedAt": "2026-05-12T17:49:03.581Z"
+  },
+  {
+    "city_id": "70",
+    "city_name": "Karaman",
+    "_id": "mp2xd6u60f64po7j",
+    "createdAt": "2026-05-12T17:49:03.582Z",
+    "updatedAt": "2026-05-12T17:49:03.582Z"
+  },
+  {
+    "city_id": "71",
+    "city_name": "Kırıkkale",
+    "_id": "mp2xd6u6bgewjumn",
+    "createdAt": "2026-05-12T17:49:03.582Z",
+    "updatedAt": "2026-05-12T17:49:03.582Z"
+  },
+  {
+    "city_id": "72",
+    "city_name": "Batman",
+    "_id": "mp2xd6u7b5zzu505",
+    "createdAt": "2026-05-12T17:49:03.583Z",
+    "updatedAt": "2026-05-12T17:49:03.583Z"
+  },
+  {
+    "city_id": "73",
+    "city_name": "Şırnak",
+    "_id": "mp2xd6u8mbimmhqa",
+    "createdAt": "2026-05-12T17:49:03.584Z",
+    "updatedAt": "2026-05-12T17:49:03.584Z"
+  },
+  {
+    "city_id": "74",
+    "city_name": "Bartın",
+    "_id": "mp2xd6u8jafnqtc7",
+    "createdAt": "2026-05-12T17:49:03.584Z",
+    "updatedAt": "2026-05-12T17:49:03.584Z"
+  },
+  {
+    "city_id": "75",
+    "city_name": "Ardahan",
+    "_id": "mp2xd6u9xh2024gp",
+    "createdAt": "2026-05-12T17:49:03.585Z",
+    "updatedAt": "2026-05-12T17:49:03.585Z"
+  },
+  {
+    "city_id": "76",
+    "city_name": "Iğdır",
+    "_id": "mp2xd6u90iqsh6um",
+    "createdAt": "2026-05-12T17:49:03.585Z",
+    "updatedAt": "2026-05-12T17:49:03.585Z"
+  },
+  {
+    "city_id": "77",
+    "city_name": "Yalova",
+    "_id": "mp2xd6uai9ey8wiz",
+    "createdAt": "2026-05-12T17:49:03.586Z",
+    "updatedAt": "2026-05-12T17:49:03.586Z"
+  },
+  {
+    "city_id": "78",
+    "city_name": "Karabük",
+    "_id": "mp2xd6ubj751o1ed",
+    "createdAt": "2026-05-12T17:49:03.587Z",
+    "updatedAt": "2026-05-12T17:49:03.587Z"
+  },
+  {
+    "city_id": "79",
+    "city_name": "Kilis",
+    "_id": "mp2xd6ucdnwzq9w4",
+    "createdAt": "2026-05-12T17:49:03.588Z",
+    "updatedAt": "2026-05-12T17:49:03.588Z"
+  },
+  {
+    "city_id": "80",
+    "city_name": "Osmaniye",
+    "_id": "mp2xd6udifmzjjan",
+    "createdAt": "2026-05-12T17:49:03.589Z",
+    "updatedAt": "2026-05-12T17:49:03.589Z"
+  },
+  {
+    "city_id": "81",
+    "city_name": "Düzce",
+    "_id": "mp2xd6ues2ad7226",
+    "createdAt": "2026-05-12T17:49:03.590Z",
+    "updatedAt": "2026-05-12T17:49:03.590Z"
+  }
+]

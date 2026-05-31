@@ -1,0 +1,33 @@
+[
+  {
+    "ticket_id": "TK-MP5EUC686GWZ",
+    "passenger_name": "Test",
+    "passenger_surname": "User",
+    "passenger_email": "test@test.com",
+    "flight_id": "mp2xocyfka3lcvwn",
+    "_id": "mp5euc685uhexzy8",
+    "createdAt": "2026-05-14T11:33:49.472Z",
+    "updatedAt": "2026-05-14T11:33:49.472Z"
+  },
+  {
+    "ticket_id": "TK-MP5EVIT94QJQ",
+    "passenger_name": "Test",
+    "passenger_surname": "User",
+    "passenger_email": "test@test.com",
+    "flight_id": "mp2xocyfka3lcvwn",
+    "_id": "mp5evit9aknh9g9a",
+    "createdAt": "2026-05-14T11:34:44.733Z",
+    "updatedAt": "2026-05-14T11:34:44.733Z"
+  },
+  {
+    "ticket_id": "TK-MPU8VZNNEGYY",
+    "passenger_name": "özay",
+    "passenger_surname": "kaya",
+    "passenger_email": "ozaykaya4@gmail.com",
+    "flight_id": "mp2xocyfka3lcvwn",
+    "seat_number": "12A",
+    "_id": "mpu8vznnn830oxu4",
+    "createdAt": "2026-05-31T20:41:23.267Z",
+    "updatedAt": "2026-05-31T20:41:23.267Z"
+  }
+]
