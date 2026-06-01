@@ -29,5 +29,16 @@
     "_id": "mpu8vznnn830oxu4",
     "createdAt": "2026-05-31T20:41:23.267Z",
     "updatedAt": "2026-05-31T20:41:23.267Z"
+  },
+  {
+    "ticket_id": "TK-MPV6DLCPDOUZ",
+    "passenger_name": "özay",
+    "passenger_surname": "kaya",
+    "passenger_email": "ozaykaya3@gmail.com",
+    "flight_id": "mp2xocyfka3lcvwn",
+    "seat_number": "12B",
+    "_id": "mpv6dlcp5n7lkmoy",
+    "createdAt": "2026-06-01T12:18:51.865Z",
+    "updatedAt": "2026-06-01T12:18:51.865Z"
   }
 ]

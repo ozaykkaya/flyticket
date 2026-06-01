@@ -77,11 +77,13 @@ const app = document.getElementById('app');
 function renderNav() {
   const route = getRoute();
   const isAdmin = route.startsWith('/admin');
+  const isTickets = route === '/my-tickets';
   return `
     <header class="header">
       <div class="logo" onclick="navigate('/')">FlyTicket</div>
       <nav class="nav">
-        <a href="#/" class="${!isAdmin ? 'active' : ''}">Uçuşlar</a>
+        <a href="#/" class="${!isAdmin && !isTickets ? 'active' : ''}">Uçuşlar</a>
+        <a href="#/my-tickets" class="${isTickets ? 'active' : ''}">Biletim</a>
         <a href="#/admin" class="${isAdmin ? 'active' : ''}">Admin</a>
       </nav>
     </header>`;
@@ -95,6 +97,7 @@ async function router() {
     if (path === '/') content = await renderHome();
     else if (matchRoute('/flights/:id', path)) content = await renderFlightDetail(matchRoute('/flights/:id', path).id);
     else if (path === '/confirmation') content = renderConfirmation();
+    else if (path === '/my-tickets') content = renderMyTickets();
     else if (path === '/admin/login') content = renderAdminLogin();
     else if (path === '/admin') content = await renderAdminDashboard();
     else if (path === '/admin/tickets') content = await renderAdminTickets();
@@ -397,6 +400,54 @@ async function renderAdminTickets() {
     </div>`;
 }
 
+// --- MY TICKETS (Bilet Sorgulama) ---
+function renderMyTickets() {
+  return `
+    <div style="max-width:600px;margin:0 auto;">
+      <div class="card">
+        <h2>Bilet Sorgula</h2>
+        <p style="color:var(--text-secondary);margin-bottom:20px;">Rezervasyon yaptığınız e-posta adresini girerek biletlerinizi görüntüleyebilirsiniz.</p>
+        <form id="ticketLookupForm" class="form-stack">
+          <div class="form-group">
+            <label>E-Posta Adresiniz</label>
+            <input type="email" id="lookupEmail" required placeholder="ornek@email.com">
+          </div>
+          <button type="submit" class="btn btn-primary">Biletlerimi Göster</button>
+        </form>
+        <div id="lookupResult" style="margin-top:20px;"></div>
+      </div>
+    </div>`;
+}
+
+function renderTicketCards(tickets) {
+  if (tickets.length === 0) {
+    return '<div class="empty-state"><div class="icon">🎫</div><p>Bu e-posta adresine ait bilet bulunamadı.</p></div>';
+  }
+  return tickets.map(t => {
+    const f = t.flight;
+    const routeInfo = f ? `${getCityName(f.from_city)} → ${getCityName(f.to_city)}` : 'Silinmiş uçuş';
+    const depInfo = f ? formatDateTime(f.departure_time) : '-';
+    const arrInfo = f ? formatDateTime(f.arrival_time) : '-';
+    return `
+      <div class="card" style="margin-bottom:12px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+          <div class="flight-route" style="font-size:16px;">
+            <span>${routeInfo.split(' → ')[0]}</span>
+            <span class="arrow">→</span>
+            <span>${routeInfo.split(' → ')[1] || ''}</span>
+          </div>
+          <span class="badge badge-accent">Bilet ID: ${t.ticket_id.slice(0,10)}</span>
+        </div>
+        <div class="ticket-detail">
+          <div class="row"><span class="label">Yolcu</span><span>${t.passenger_name} ${t.passenger_surname}</span></div>
+          <div class="row"><span class="label">Kalkış</span><span>${depInfo}</span></div>
+          <div class="row"><span class="label">Varış</span><span>${arrInfo}</span></div>
+          <div class="row"><span class="label">Koltuk</span><span>${t.seat_number || 'Otomatik'}</span></div>
+        </div>
+      </div>`;
+  }).join('');
+}
+
 // ============================================================
 // EVENT BINDING
 // ============================================================
@@ -494,6 +545,23 @@ function bindEvents() {
       navigate('/admin');
     } catch(err) {
       errEl.innerHTML = '<div class="alert alert-error">' + err.message + '</div>';
+    }
+  });
+
+  // Ticket Lookup
+  const tl = document.getElementById('ticketLookupForm');
+  if (tl) tl.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const email = document.getElementById('lookupEmail').value.trim();
+    const resultEl = document.getElementById('lookupResult');
+    if (!email) return;
+    resultEl.innerHTML = '<div class="spinner"></div>';
+    try {
+      await loadCities();
+      const tickets = await request('/tickets/' + encodeURIComponent(email));
+      resultEl.innerHTML = renderTicketCards(tickets);
+    } catch(err) {
+      resultEl.innerHTML = '<div class="alert alert-error">' + err.message + '</div>';
     }
   });
 }

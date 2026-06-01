@@ -7,10 +7,10 @@
     "arrival_time": "2026-06-01T08:30:00.000Z",
     "price": 500,
     "seats_total": 150,
-    "seats_available": 147,
+    "seats_available": 146,
     "_id": "mp2xocyfka3lcvwn",
     "createdAt": "2026-05-12T17:57:44.727Z",
-    "updatedAt": "2026-05-31T20:41:23.266Z"
+    "updatedAt": "2026-06-01T12:18:51.864Z"
   },
   {
     "flight_id": "FL-ANK2IST001",
